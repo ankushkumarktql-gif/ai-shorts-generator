@@ -1,0 +1,8 @@
+yt-dlp
+faster-whisper
+groq
+python-dotenv
+pydantic
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
